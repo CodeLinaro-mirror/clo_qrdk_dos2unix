@@ -2,6 +2,7 @@
 
  * Fixed possible metadata updates on an user chosen path.
  * Fix: Validated input pathname could be swapped before opening.
+ * Code cleanup.
  * New traditional Chinese translation of the manual.
  * New Latvian translations of the UI messages and manual.
 

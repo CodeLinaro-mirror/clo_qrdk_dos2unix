@@ -213,6 +213,7 @@ ACKNOWLEDGEMENTS
         acts1631kjv           Fixed conversion of CR-CR-LF in unix2dos.
 	acts1631kjv           Fixed possible metadata updates on an user chosen path.
 	acts1631kjv           Fix: Validated input pathname could be swapped before opening.
+        Basil Addington       Improved query_con_codepage().
 
 
 FINDUTILS

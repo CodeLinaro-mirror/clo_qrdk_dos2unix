@@ -101,10 +101,10 @@ unsigned short query_con_codepage(void) {
      regs.x.bx = 0xFFFE;         /* AD02 -> MS-DOS or FreeDOS only */
      regs.x.cflag |= 1;
      int86(0x2F, &regs, &regs);
-   }
 
      if ((!(regs.x.cflag)) && (regs.x.bx < 0xFFFE))
        param_block[1] = regs.x.bx;
+   }
 
    return param_block[1];
 
@@ -135,10 +135,10 @@ unsigned short query_con_codepage(void) {
      regs.x.ebx = 0xFFFE;         /* AD02 -> MS-DOS or FreeDOS only */
      regs.x.cflag |= 1;
      int386(0x2F, &regs, &regs);
-   }
 
      if ((!(regs.x.cflag)) && (regs.x.ebx < 0xFFFE))
        param_block[1] = regs.x.ebx;
+   }
 
    return param_block[1];
 
@@ -177,7 +177,8 @@ unsigned short query_con_codepage(void) {
   ULONG cp[3];
   ULONG cplen;
 
-  DosQueryCp(sizeof(cp), cp, &cplen);
+  if (DosQueryCp(sizeof(cp), cp, &cplen) != 0)
+    return(0);
   return((unsigned short)cp[0]);
 }
 
@@ -188,7 +189,8 @@ unsigned short query_con_codepage(void) {
 #endif
 
 #ifdef TEST
-int main() {
+#include <stdio.h>
+int main(void) {
   printf("\nCP%u\n",query_con_codepage() );  /* should be same result as */
   return 0;                                  /*   "mode con cp /status" */
 }
