@@ -1,5 +1,6 @@
 2026-11-23 Basil Addington <Basil.Addington@BazTekRestoration.com>
 	* Improved query_con_codepage().
+	* Cleanup common.h.
 
 2026-11-10 Rihards Priedītis <rprieditis@gmail.com>
 	* New Latvian translations of the UI messages and manual.
