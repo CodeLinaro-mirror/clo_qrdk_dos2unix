@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dos2unix 7.5.7-beta3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 20:31+0100\n"
+"POT-Creation-Date: 2026-11-30 22:00+0100\n"
 "PO-Revision-Date: 2026-11-10 18:57+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
@@ -68,17 +68,17 @@ msgstr ""
 "Visas tiesības aizsargātas.\n"
 "\n"
 
-#: common.c:105
+#: common.c:110
 #, c-format
 msgid "Failed to write to temporary output file %s:"
 msgstr "Neizdevās rakstīt pagaidu izvades failā %s:"
 
-#: common.c:107
+#: common.c:112
 #, c-format
 msgid "Failed to close input file %s:"
 msgstr "Neizdevās aizvērt ievades failu %s:"
 
-#: common.c:654
+#: common.c:659
 msgid ""
 "Redistribution and use in source and binary forms, with or without\n"
 "modification, are permitted provided that the following conditions\n"
@@ -99,7 +99,7 @@ msgstr ""
 "   piegādāti kopā ar izplatīto programmatūru.\n"
 "\n"
 
-#: common.c:664
+#: common.c:669
 msgid ""
 "THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY\n"
 "EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n"
@@ -126,60 +126,60 @@ msgstr ""
 "PROGRAMMATŪRAS LIETOŠANAS, PAT JA PAR ŠĀDU ZAUDĒJUMU IESPĒJAMĪBU\n"
 "BIJA BRĪDINĀTS.\n"
 
-#: common.c:689
+#: common.c:694
 #, c-format
 msgid "Usage: %s [options] [file ...] [-n infile outfile ...]\n"
 msgstr "Lietošana: %s [opcijas] [fails ...] [-n ievades_fails izvades_fails ...]\n"
 
-#: common.c:691
+#: common.c:696
 msgid " --allow-chown         allow file ownership change\n"
 msgstr " --allow-chown         atļaut mainīt faila īpašnieku\n"
 
-#: common.c:693
+#: common.c:698
 msgid " -ascii                default conversion mode\n"
 msgstr " -ascii                noklusējuma pārveides režīms\n"
 
-#: common.c:694
+#: common.c:699
 msgid " -iso                  conversion between DOS and ISO-8859-1 character set\n"
 msgstr " -iso                  pārveide starp DOS un ISO-8859-1 rakstzīmju kopu\n"
 
-#: common.c:695
+#: common.c:700
 msgid "   -1252               use Windows code page 1252 (Western European)\n"
 msgstr "   -1252               izmantot Windows kodu lappusi 1252 (Rietumeiropas)\n"
 
-#: common.c:696
+#: common.c:701
 msgid "   -437                use DOS code page 437 (US) (default)\n"
 msgstr "   -437                izmantot DOS kodu lappusi 437 (ASV) (noklusējums)\n"
 
-#: common.c:697
+#: common.c:702
 msgid "   -850                use DOS code page 850 (Western European)\n"
 msgstr "   -850                izmantot DOS kodu lappusi 850 (Rietumeiropas)\n"
 
-#: common.c:698
+#: common.c:703
 msgid "   -860                use DOS code page 860 (Portuguese)\n"
 msgstr "   -860                izmantot DOS kodu lappusi 860 (portugāļu)\n"
 
-#: common.c:699
+#: common.c:704
 msgid "   -863                use DOS code page 863 (French Canadian)\n"
 msgstr "   -863                izmantot DOS kodu lappusi 863 (Kanādas franču)\n"
 
-#: common.c:700
+#: common.c:705
 msgid "   -865                use DOS code page 865 (Nordic)\n"
 msgstr "   -865                izmantot DOS kodu lappusi 865 (Ziemeļvalstu)\n"
 
-#: common.c:701
+#: common.c:706
 msgid " -7                    convert 8 bit characters to 7 bit space\n"
 msgstr " -7                    pārveidot 8 bitu rakstzīmes uz 7 bitu telpu\n"
 
-#: common.c:703
+#: common.c:708
 msgid " -b, --keep-bom        keep Byte Order Mark\n"
 msgstr " -b, --keep-bom        paturēt baitu secības zīmi (BOM)\n"
 
-#: common.c:705
+#: common.c:710
 msgid " -b, --keep-bom        keep Byte Order Mark (default)\n"
 msgstr " -b, --keep-bom        paturēt baitu secības zīmi (BOM) (noklusējums)\n"
 
-#: common.c:706
+#: common.c:711
 msgid ""
 " -c, --convmode        conversion mode\n"
 "   convmode            ascii, 7bit, iso, mac, default to ascii\n"
@@ -187,7 +187,7 @@ msgstr ""
 " -c, --convmode        pārveides režīms\n"
 "   convmode            ascii, 7bit, iso, mac; noklusējums ascii\n"
 
-#: common.c:709
+#: common.c:714
 msgid ""
 " -D, --display-enc     set encoding of displayed text messages\n"
 "   encoding            ansi, unicode, utf8, default to ansi\n"
@@ -195,27 +195,27 @@ msgstr ""
 " -D, --display-enc     iestatīt parādīto teksta ziņojumu kodējumu\n"
 "   encoding            ansi, unicode, utf8; noklusējums ansi\n"
 
-#: common.c:712
+#: common.c:717
 msgid " -e, --add-eol         add a line break to the last line if there isn't one\n"
 msgstr " -e, --add-eol         pievienot pēdējai rindai rindas pārnesumu, ja tā nav\n"
 
-#: common.c:713
+#: common.c:718
 msgid " --error-binary        return an error when a binary file is skipped\n"
 msgstr " --error-binary        atgriezt kļūdu, ja izlaists binārs fails\n"
 
-#: common.c:714
+#: common.c:719
 msgid " -f, --force           force conversion of binary files\n"
 msgstr " -f, --force           piespiedu kārtā pārveidot binārus failus\n"
 
-#: common.c:717
+#: common.c:722
 msgid " -gb, --gb18030        convert UTF-16 to GB18030\n"
 msgstr " -gb, --gb18030        pārveidot UTF-16 uz GB18030\n"
 
-#: common.c:720
+#: common.c:725
 msgid " -h, --help            display this help text\n"
 msgstr " -h, --help            parādīt šo palīdzības tekstu\n"
 
-#: common.c:721
+#: common.c:726
 msgid ""
 " -i, --info[=FLAGS]    display file information\n"
 "   file ...            files to analyze\n"
@@ -223,23 +223,23 @@ msgstr ""
 " -i, --info[=FLAGS]    parādīt informāciju par failu\n"
 "   fails ...           analizējamie faili\n"
 
-#: common.c:723
+#: common.c:728
 msgid " -k, --keepdate        keep output file date\n"
 msgstr " -k, --keepdate        saglabāt izvades faila datumu\n"
 
-#: common.c:724
+#: common.c:729
 msgid " -L, --license         display software license\n"
 msgstr " -L, --license         parādīt programmatūras licenci\n"
 
-#: common.c:725
+#: common.c:730
 msgid " -l, --newline         add additional newline\n"
 msgstr " -l, --newline         pievienot papildu jaunu rindu\n"
 
-#: common.c:726
+#: common.c:731
 msgid " -m, --add-bom         add Byte Order Mark (default UTF-8)\n"
 msgstr " -m, --add-bom         pievienot baitu secības zīmi (noklusējums UTF-8)\n"
 
-#: common.c:727
+#: common.c:732
 msgid ""
 " -n, --newfile         write to new file\n"
 "   infile              original file in new-file mode\n"
@@ -249,25 +249,25 @@ msgstr ""
 "   ievades_fails       sākotnējais fails jaunā faila režīmā\n"
 "   izvades_fails       izvades fails jaunā faila režīmā\n"
 
-#: common.c:731
+#: common.c:736
 msgid " --no-allow-chown      don't allow file ownership change (default)\n"
 msgstr " --no-allow-chown      neatļaut mainīt faila īpašnieku (noklusējums)\n"
 
-#: common.c:733
+#: common.c:738
 msgid " --no-add-eol          don't add a line break to the last line if there isn't one (default)\n"
 msgstr ""
 " --no-add-eol          nepievienot pēdējai rindai rindas pārnesumu, ja tā nav\n"
 "                       (noklusējums)\n"
 
-#: common.c:734
+#: common.c:739
 msgid " --no-error-binary     don't return an error when a binary file is skipped (default)\n"
 msgstr " --no-error-binary     neatgriezt kļūdu, ja izlaists binārs fails (noklusējums)\n"
 
-#: common.c:735
+#: common.c:740
 msgid " -O, --to-stdout       write to standard output\n"
 msgstr " -O, --to-stdout       rakstīt standarta izvadē\n"
 
-#: common.c:736
+#: common.c:741
 msgid ""
 " -o, --oldfile         write to old file (default)\n"
 "   file ...            files to convert in old-file mode\n"
@@ -275,43 +275,43 @@ msgstr ""
 " -o, --oldfile         rakstīt vecajā failā (noklusējums)\n"
 "   fails ...           pārveidojamie faili vecā faila režīmā\n"
 
-#: common.c:738
+#: common.c:743
 msgid " -q, --quiet           quiet mode, suppress all warnings\n"
 msgstr " -q, --quiet           klusais režīms, apspiest visus brīdinājumus\n"
 
-#: common.c:740
+#: common.c:745
 msgid " -r, --remove-bom      remove Byte Order Mark (default)\n"
 msgstr " -r, --remove-bom      noņemt baitu secības zīmi (noklusējums)\n"
 
-#: common.c:742
+#: common.c:747
 msgid " -r, --remove-bom      remove Byte Order Mark\n"
 msgstr " -r, --remove-bom      noņemt baitu secības zīmi\n"
 
-#: common.c:743
+#: common.c:748
 msgid " -s, --safe            skip binary files (default)\n"
 msgstr " -s, --safe            izlaist binārus failus (noklusējums)\n"
 
-#: common.c:745
+#: common.c:750
 msgid " -u,  --keep-utf16     keep UTF-16 encoding\n"
 msgstr " -u,  --keep-utf16  saglabāt UTF-16 kodējumu\n"
 
-#: common.c:746
+#: common.c:751
 msgid " -ul, --assume-utf16le assume that the input format is UTF-16LE\n"
 msgstr " -ul, --assume-utf16le pieņemt, ka ievades formāts ir UTF-16LE\n"
 
-#: common.c:747
+#: common.c:752
 msgid " -ub, --assume-utf16be assume that the input format is UTF-16BE\n"
 msgstr " -ub, --assume-utf16be pieņemt, ka ievades formāts ir UTF-16BE\n"
 
-#: common.c:749
+#: common.c:754
 msgid " -v,  --verbose        verbose operation\n"
 msgstr " -v,  --verbose  detalizēta darbība\n"
 
-#: common.c:751
+#: common.c:756
 msgid " -F, --follow-symlink  follow symbolic links and convert the targets\n"
 msgstr " -F, --follow-symlink  sekot simboliskajām saitēm un pārveidot to mērķus\n"
 
-#: common.c:754
+#: common.c:759
 msgid ""
 " -R, --replace-symlink replace symbolic links with converted files\n"
 "                         (original target files remain unchanged)\n"
@@ -319,267 +319,267 @@ msgstr ""
 " -R, --replace-symlink aizstāt simboliskās saites ar pārveidotajiem failiem\n"
 "                         (sākotnējie mērķa faili paliek nemainīti)\n"
 
-#: common.c:756
+#: common.c:761
 msgid " -S, --skip-symlink    keep symbolic links and targets unchanged (default)\n"
 msgstr ""
 " -S, --skip-symlink    saglabāt simboliskās saites un mērķus nemainītus\n"
 "                       (noklusējums)\n"
 
-#: common.c:758
+#: common.c:763
 msgid " -V, --version         display version number\n"
 msgstr " -V, --version         parādīt versijas numuru\n"
 
-#: common.c:770
+#: common.c:775
 msgid "DOS 16 bit version (Watcom C).\n"
 msgstr "DOS 16 bitu versija (Watcom C).\n"
 
-#: common.c:772
+#: common.c:777
 msgid "DOS 16 bit version (Turbo C).\n"
 msgstr "DOS 16 bitu versija (Turbo C).\n"
 
-#: common.c:774
+#: common.c:779
 msgid "DOS 32 bit version (Watcom C).\n"
 msgstr "DOS 32 bitu versija (Watcom C).\n"
 
-#: common.c:776
+#: common.c:781
 msgid "DOS 32 bit version (DJGPP).\n"
 msgstr "DOS 32 bitu versija (DJGPP).\n"
 
-#: common.c:778
+#: common.c:783
 msgid "MSYS version.\n"
 msgstr "MSYS versija.\n"
 
-#: common.c:780
+#: common.c:785
 msgid "Cygwin version.\n"
 msgstr "Cygwin versija.\n"
 
-#: common.c:782
+#: common.c:787
 msgid "Windows 64 bit version (MinGW-w64).\n"
 msgstr "Windows 64 bitu versija (MinGW-w64).\n"
 
-#: common.c:784
+#: common.c:789
 msgid "Windows 32 bit version (Watcom C).\n"
 msgstr "Windows 32 bitu versija (Watcom C).\n"
 
-#: common.c:786
+#: common.c:791
 msgid "Windows 32 bit version (MinGW-w64).\n"
 msgstr "Windows 32 bitu versija (MinGW-w64).\n"
 
-#: common.c:788
+#: common.c:793
 msgid "Windows 32 bit version (MinGW).\n"
 msgstr "Windows 32 bitu versija (MinGW).\n"
 
-#: common.c:790
+#: common.c:795
 #, c-format
 msgid "Windows 64 bit version (MSVC %d).\n"
 msgstr "Windows 64 bitu versija (MSVC %d).\n"
 
-#: common.c:792
+#: common.c:797
 #, c-format
 msgid "Windows 32 bit version (MSVC %d).\n"
 msgstr "Windows 32 bitu versija (MSVC %d).\n"
 
-#: common.c:794
+#: common.c:799
 msgid "OS/2 version (Watcom C).\n"
 msgstr "OS/2 versija (Watcom C).\n"
 
-#: common.c:796
+#: common.c:801
 msgid "OS/2 version (EMX).\n"
 msgstr "OS/2 versija (EMX).\n"
 
-#: common.c:798
+#: common.c:803
 #, c-format
 msgid "%s version.\n"
 msgstr "%s versija.\n"
 
-#: common.c:804
+#: common.c:809
 msgid "With Unicode UTF-16 support.\n"
 msgstr "Ar Unicode UTF-16 atbalstu.\n"
 
-#: common.c:806
+#: common.c:811
 msgid "Without Unicode UTF-16 support.\n"
 msgstr "Bez Unicode UTF-16 atbalsta.\n"
 
-#: common.c:810
+#: common.c:815
 msgid "With Unicode file name support.\n"
 msgstr "Ar Unicode failu nosaukumu atbalstu.\n"
 
-#: common.c:812
+#: common.c:817
 msgid "Without Unicode file name support.\n"
 msgstr "Bez Unicode failu nosaukumu atbalsta.\n"
 
-#: common.c:816
+#: common.c:821
 msgid "With native language support.\n"
 msgstr "Ar dzimtās valodas atbalstu.\n"
 
-#: common.c:821
+#: common.c:826
 msgid "With support to preserve the user and group ownership of files.\n"
 msgstr "Ar atbalstu failu lietotāja un grupas īpašumtiesību saglabāšanai.\n"
 
-#: common.c:823
+#: common.c:828
 msgid "Without support to preserve the user and group ownership of files.\n"
 msgstr "Bez atbalsta failu lietotāja un grupas īpašumtiesību saglabāšanai.\n"
 
-#: common.c:1039
+#: common.c:1044
 msgid "Path for temporary output file is too long:"
 msgstr "Pagaidu izvades faila ceļš ir pārāk garš:"
 
-#: common.c:1325 common.c:1332 common.c:1339 common.c:1346 common.c:1358
-#: common.c:1365
+#: common.c:1330 common.c:1337 common.c:1344 common.c:1351 common.c:1363
+#: common.c:1370
 #, c-format
 msgid "Writing %s BOM.\n"
 msgstr "Raksta %s BOM.\n"
 
-#: common.c:1325 common.c:1378 common.c:2085 common.c:2106
+#: common.c:1330 common.c:1383 common.c:2116 common.c:2137
 msgid "UTF-16LE"
 msgstr "UTF-16LE"
 
-#: common.c:1332 common.c:1381 common.c:2087 common.c:2108
+#: common.c:1337 common.c:1386 common.c:2118 common.c:2139
 msgid "UTF-16BE"
 msgstr "UTF-16BE"
 
-#: common.c:1339 common.c:1358 common.c:1387 common.c:2098
+#: common.c:1344 common.c:1363 common.c:1392 common.c:2129
 msgid "GB18030"
 msgstr "GB18030"
 
-#: common.c:1346 common.c:1365 common.c:1384 common.c:2100
+#: common.c:1351 common.c:1370 common.c:1389 common.c:2131
 msgid "UTF-8"
 msgstr "UTF-8"
 
-#: common.c:1410
+#: common.c:1415
 #, c-format
 msgid "Input file %s has %s BOM.\n"
 msgstr "Ievades failam %s ir %s BOM.\n"
 
-#: common.c:1451 common.c:1493
+#: common.c:1456 common.c:1498
 msgid "Assuming UTF-16LE encoding.\n"
 msgstr "Pieņem UTF-16LE kodējumu.\n"
 
-#: common.c:1455 common.c:1497
+#: common.c:1460 common.c:1502
 msgid "Assuming UTF-16BE encoding.\n"
 msgstr "Pieņem UTF-16BE kodējumu.\n"
 
-#: common.c:1660
+#: common.c:1667
 #, c-format
 msgid "problems resolving symbolic link '%s'\n"
 msgstr "problēmas, atrisinot simbolisko saiti '%s'\n"
 
-#: common.c:1678
+#: common.c:1685
 #, c-format
 msgid "Failed to open temporary output file: %s\n"
 msgstr "Neizdevās atvērt pagaidu izvades failu: %s\n"
 
-#: common.c:1690
+#: common.c:1697
 #, c-format
 msgid "using %s as temporary file\n"
 msgstr "izmanto %s kā pagaidu failu\n"
 
-#: common.c:1757 common.c:1785
+#: common.c:1778 common.c:1814
 #, c-format
 msgid "Failed to change the permissions of temporary output file %s:"
 msgstr "Neizdevās mainīt pagaidu izvades faila %s atļaujas:"
 
-#: common.c:1773
+#: common.c:1798
 #, c-format
 msgid "The user and/or group ownership of file %s is not preserved.\n"
 msgstr "Faila %s lietotāja un/vai grupas īpašumtiesības netiek saglabātas.\n"
 
-#: common.c:1795
+#: common.c:1824
 #, c-format
 msgid "Failed to change the owner and group of temporary output file %s:"
 msgstr "Neizdevās mainīt pagaidu izvades faila %s īpašnieku un grupu:"
 
-#: common.c:1877
+#: common.c:1908
 #, c-format
 msgid "problems renaming '%s' to '%s':"
 msgstr "problēmas, pārdēvējot '%s' par '%s':"
 
-#: common.c:1881
+#: common.c:1912
 #, c-format
 msgid "          which is the target of symbolic link '%s'\n"
 msgstr "          kas ir simboliskās saites '%s' mērķis\n"
 
-#: common.c:1883
+#: common.c:1914
 #, c-format
 msgid "          output file remains in '%s'\n"
 msgstr "          izvades fails paliek '%s'\n"
 
-#: common.c:2060 common.c:2155
+#: common.c:2091 common.c:2186
 #, c-format
 msgid "Skipping binary file %s\n"
 msgstr "Izlaiž bināro failu %s\n"
 
-#: common.c:2063 common.c:2158
+#: common.c:2094 common.c:2189
 #, c-format
 msgid "code page %d is not supported.\n"
 msgstr "kodu lappuse %d netiek atbalstīta.\n"
 
-#: common.c:2067 common.c:2162 common.c:2250
+#: common.c:2098 common.c:2193 common.c:2281
 #, c-format
 msgid "Skipping UTF-16 file %s, the size of wchar_t is %d bytes.\n"
 msgstr "Izlaiž UTF-16 failu %s, wchar_t izmērs ir %d baiti.\n"
 
-#: common.c:2070 common.c:2165
+#: common.c:2101 common.c:2196
 #, c-format
 msgid "Skipping UTF-16 file %s, an UTF-16 conversion error occurred on line %u.\n"
 msgstr "Izlaiž UTF-16 failu %s, rindā %u radās UTF-16 pārveides kļūda.\n"
 
-#: common.c:2074 common.c:2169
+#: common.c:2105 common.c:2200
 #, c-format
 msgid "Skipping UTF-16 file %s, UTF-16 conversion is not supported in this version of %s.\n"
 msgstr "Izlaiž UTF-16 failu %s, UTF-16 pārveide netiek atbalstīta šajā %s versijā.\n"
 
-#: common.c:2140 common.c:2239
+#: common.c:2171 common.c:2270
 #, c-format
 msgid "Skipping %s, not a regular file.\n"
 msgstr "Izlaiž %s, tas nav parasts fails.\n"
 
-#: common.c:2144
+#: common.c:2175
 #, c-format
 msgid "Skipping %s, output file %s is a symbolic link.\n"
 msgstr "Izlaiž %s, izvades fails %s ir simboliskā saite.\n"
 
-#: common.c:2146
+#: common.c:2177
 #, c-format
 msgid "Skipping symbolic link %s.\n"
 msgstr "Izlaiž simbolisko saiti %s.\n"
 
-#: common.c:2149 common.c:2244
+#: common.c:2180 common.c:2275
 #, c-format
 msgid "Skipping symbolic link %s, target is not a regular file.\n"
 msgstr "Izlaiž simbolisko saiti %s, mērķis nav parasts fails.\n"
 
-#: common.c:2152
+#: common.c:2183
 #, c-format
 msgid "Skipping %s, target of symbolic link %s is not a regular file.\n"
 msgstr "Izlaiž %s, simboliskās saites %s mērķis nav parasts fails.\n"
 
-#: common.c:2177
+#: common.c:2208
 #, c-format
 msgid "converting file %s to file %s in Unix format...\n"
 msgstr "pārveido failu %s par failu %s Unix formātā...\n"
 
-#: common.c:2179
+#: common.c:2210
 #, c-format
 msgid "converting file %s to Unix format...\n"
 msgstr "pārveido failu %s Unix formātā...\n"
 
-#: common.c:2183
+#: common.c:2214
 #, c-format
 msgid "converting file %s to file %s in Mac format...\n"
 msgstr "pārveido failu %s par failu %s Mac formātā...\n"
 
-#: common.c:2185
+#: common.c:2216
 #, c-format
 msgid "converting file %s to Mac format...\n"
 msgstr "pārveido failu %s Mac formātā...\n"
 
-#: common.c:2188
+#: common.c:2219
 #, c-format
 msgid "converting file %s to file %s in DOS format...\n"
 msgstr "pārveido failu %s par failu %s DOS formātā...\n"
 
-#: common.c:2190
+#: common.c:2221
 #, c-format
 msgid "converting file %s to DOS format...\n"
 msgstr "pārveido failu %s DOS formātā...\n"
@@ -590,7 +590,7 @@ msgstr "pārveido failu %s DOS formātā...\n"
 #. 3rd %s is encoding of output file.
 #. 4th %s is name of output file.
 #. E.g.: converting UTF-16LE file in.txt to UTF-8 file out.txt in Unix format...
-#: common.c:2202
+#: common.c:2233
 #, c-format
 msgid "converting %s file %s to %s file %s in Unix format...\n"
 msgstr "pārveido %s failu %s par %s failu %s Unix formātā...\n"
@@ -600,105 +600,105 @@ msgstr "pārveido %s failu %s par %s failu %s Unix formātā...\n"
 #. 2nd %s is name of input file.
 #. 3rd %s is encoding of output (input file is overwritten).
 #. E.g.: converting UTF-16LE file foo.txt to UTF-8 Unix format...
-#: common.c:2209
+#: common.c:2240
 #, c-format
 msgid "converting %s file %s to %s Unix format...\n"
 msgstr "pārveido %s failu %s par %s Unix formātā...\n"
 
-#: common.c:2213
+#: common.c:2244
 #, c-format
 msgid "converting %s file %s to %s file %s in Mac format...\n"
 msgstr "pārveido %s failu %s par %s failu %s Mac formātā...\n"
 
-#: common.c:2215
+#: common.c:2246
 #, c-format
 msgid "converting %s file %s to %s Mac format...\n"
 msgstr "pārveido %s failu %s par %s Mac formātā...\n"
 
-#: common.c:2218
+#: common.c:2249
 #, c-format
 msgid "converting %s file %s to %s file %s in DOS format...\n"
 msgstr "pārveido %s failu %s par %s failu %s DOS formātā...\n"
 
-#: common.c:2220
+#: common.c:2251
 #, c-format
 msgid "converting %s file %s to %s DOS format...\n"
 msgstr "pārveido %s failu %s par %s DOS formātā...\n"
 
-#: common.c:2227
+#: common.c:2258
 #, c-format
 msgid "problems converting file %s to file %s\n"
 msgstr "problēmas, pārveidojot failu %s par failu %s\n"
 
-#: common.c:2229
+#: common.c:2260
 #, c-format
 msgid "problems converting file %s\n"
 msgstr "problēmas, pārveidojot failu %s\n"
 
-#: common.c:2392 common.c:2449
+#: common.c:2423 common.c:2480
 #, c-format
 msgid "cannot read from input file %s:"
 msgstr "nevar lasīt no ievades faila %s:"
 
-#: common.c:2633
+#: common.c:2664
 #, c-format
 msgid "wrong flag '%c' for option -i or --info\n"
 msgstr "nepareizs karogs '%c' opcijai -i vai --info\n"
 
-#: common.c:2774 common.c:2817
+#: common.c:2805 common.c:2848
 #, c-format
 msgid "active code page: %d\n"
 msgstr "aktīvā kodu lappuse: %d\n"
 
-#: common.c:2829
+#: common.c:2860
 #, c-format
 msgid "invalid %s conversion mode specified\n"
 msgstr "norādīts nederīgs %s pārveides režīms\n"
 
-#: common.c:2837 common.c:2867
+#: common.c:2868 common.c:2898
 #, c-format
 msgid "option '%s' requires an argument\n"
 msgstr "opcijai '%s' nepieciešams arguments\n"
 
-#: common.c:2859
+#: common.c:2890
 #, c-format
 msgid "invalid %s display encoding specified\n"
 msgstr "norādīts nederīgs %s parādīšanas kodējums\n"
 
-#: common.c:2879 common.c:2893 common.c:2905
+#: common.c:2910 common.c:2924 common.c:2936
 #, c-format
 msgid "target of file %s not specified in new-file mode\n"
 msgstr "jaunā faila režīmā nav norādīts faila %s mērķis\n"
 
-#: common.c:2988
+#: common.c:3019
 #, c-format
 msgid "cannot read from input file: %s\n"
 msgstr "nevar lasīt no ievades faila: %s\n"
 
-#: common.c:2998 common.c:3010
+#: common.c:3029 common.c:3041
 #, c-format
 msgid "cannot write to output file: %s\n"
 msgstr "nevar rakstīt izvades failā: %s\n"
 
-#: common.c:3041 common.c:3082
+#: common.c:3072 common.c:3113
 msgid "error: Invalid surrogate pair. Missing low surrogate.\n"
 msgstr "kļūda: nederīgs aizstājējpāris. Trūkst apakšējā aizstājēja.\n"
 
-#: common.c:3100
+#: common.c:3131
 msgid "error: Invalid surrogate pair. Missing high surrogate.\n"
 msgstr "kļūda: nederīgs aizstājējpāris. Trūkst augšējā aizstājēja.\n"
 
-#: common.c:3203
+#: common.c:3234
 #, c-format
 msgid "Converted %u out of %u line breaks.\n"
 msgstr "Pārveidoti %u no %u rindu pārnesumiem.\n"
 
-#: common.c:3217
+#: common.c:3248
 #, c-format
 msgid "Binary symbol 0x00%02X found at line %u\n"
 msgstr "Binārs simbols 0x00%02X atrasts rindā %u\n"
 
-#: common.c:3241
+#: common.c:3272
 #, c-format
 msgid "Binary symbol 0x%02X found at line %u\n"
 msgstr "Binārs simbols 0x%02X atrasts rindā %u\n"

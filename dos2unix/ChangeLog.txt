@@ -11,7 +11,7 @@
 	  in a directory that a less privileged user can modify.
 	  In old file with skip symlink mode, a user could after the symlink
 	  check replace the file with a symlink to a random file. Dos2unix
-	  would then convert the symlynk target to a file with the original
+	  would then convert the symlink target to a file with the original
 	  input file name. Dos2unix will now check if the opened file is
 	  not a symlink.
 

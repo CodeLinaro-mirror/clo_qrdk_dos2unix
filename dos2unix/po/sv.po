@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dos2unix 7.5.3-beta8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-10 19:57+0100\n"
+"POT-Creation-Date: 2026-11-30 22:00+0100\n"
 "PO-Revision-Date: 2026-02-22 13:23+0800\n"
 "Last-Translator: Sebastian Rasmussen <sebras@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -68,17 +68,17 @@ msgstr ""
 "Alla rättigheter reserverade.\n"
 "\n"
 
-#: common.c:105
+#: common.c:110
 #, c-format
 msgid "Failed to write to temporary output file %s:"
 msgstr "Misslyckades att skriva till temporär utmatningsfil %s:"
 
-#: common.c:107
+#: common.c:112
 #, c-format
 msgid "Failed to close input file %s:"
 msgstr "Misslyckades att stänga inmatningsfil %s:"
 
-#: common.c:654
+#: common.c:659
 msgid ""
 "Redistribution and use in source and binary forms, with or without\n"
 "modification, are permitted provided that the following conditions\n"
@@ -100,7 +100,7 @@ msgstr ""
 "   med distributionen.\n"
 "\n"
 
-#: common.c:664
+#: common.c:669
 msgid ""
 "THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY\n"
 "EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE\n"
@@ -128,60 +128,60 @@ msgstr ""
 "ANVÄNDNING AV DENNA MJUKVARA, ÄVEN OM UNDERRÄTTAD OM MÖJLIGHETEN FÖR\n"
 "SÅDAN SKADA.\n"
 
-#: common.c:689
+#: common.c:694
 #, c-format
 msgid "Usage: %s [options] [file ...] [-n infile outfile ...]\n"
 msgstr "Användning: %s [flaggor] [fil …] [-n infil utfil …]\n"
 
-#: common.c:691
+#: common.c:696
 msgid " --allow-chown         allow file ownership change\n"
 msgstr " --allow-chown         tillåt ändring av ägarskap för fil\n"
 
-#: common.c:693
+#: common.c:698
 msgid " -ascii                default conversion mode\n"
 msgstr " -ascii                standardkonverteringsläge\n"
 
-#: common.c:694
+#: common.c:699
 msgid " -iso                  conversion between DOS and ISO-8859-1 character set\n"
 msgstr " -iso                  konvertering mellan DOS och ISO-8859-1 teckenuppsättningar\n"
 
-#: common.c:695
+#: common.c:700
 msgid "   -1252               use Windows code page 1252 (Western European)\n"
 msgstr "   -1252               använd Windows teckentabell 1252 (västeuropeisk)\n"
 
-#: common.c:696
+#: common.c:701
 msgid "   -437                use DOS code page 437 (US) (default)\n"
 msgstr "   -437                använd DOS teckentabell 437 (USA) (standard)\n"
 
-#: common.c:697
+#: common.c:702
 msgid "   -850                use DOS code page 850 (Western European)\n"
 msgstr "   -850                använd DOS teckentabell 850 (västeuropeisk)\n"
 
-#: common.c:698
+#: common.c:703
 msgid "   -860                use DOS code page 860 (Portuguese)\n"
 msgstr "   -860                använd DOS teckentabell 860 (portugisisk)\n"
 
-#: common.c:699
+#: common.c:704
 msgid "   -863                use DOS code page 863 (French Canadian)\n"
 msgstr "   -863                använd DOS teckentabell 863 (fransk-kanadensisk)\n"
 
-#: common.c:700
+#: common.c:705
 msgid "   -865                use DOS code page 865 (Nordic)\n"
 msgstr "   -865                använd DOS-teckentabell 865 (nordisk)\n"
 
-#: common.c:701
+#: common.c:706
 msgid " -7                    convert 8 bit characters to 7 bit space\n"
 msgstr " -7                    konvertera 8-bitars tecken till 7-bitars blanksteg\n"
 
-#: common.c:703
+#: common.c:708
 msgid " -b, --keep-bom        keep Byte Order Mark\n"
 msgstr " -b, --keep-bom        behåll byteordningsmarkering (Byte Order Mark)\n"
 
-#: common.c:705
+#: common.c:710
 msgid " -b, --keep-bom        keep Byte Order Mark (default)\n"
 msgstr " -b, --keep-bom        behåll byteordningsmarkering (Byte Order Mark) (standard)\n"
 
-#: common.c:706
+#: common.c:711
 msgid ""
 " -c, --convmode        conversion mode\n"
 "   convmode            ascii, 7bit, iso, mac, default to ascii\n"
@@ -189,7 +189,7 @@ msgstr ""
 " -c, --convmode        konverteringsläge\n"
 "   konverteringsläge   ascii, 7bit, iso, mac, standard är ascii\n"
 
-#: common.c:709
+#: common.c:714
 msgid ""
 " -D, --display-enc     set encoding of displayed text messages\n"
 "   encoding            ansi, unicode, utf8, default to ansi\n"
@@ -197,27 +197,27 @@ msgstr ""
 " -D, --display-enc     ställ in kodning för visade textmeddelanden\n"
 "   kodning             ansi, unicode, utf8, standard är ansi\n"
 
-#: common.c:712
+#: common.c:717
 msgid " -e, --add-eol         add a line break to the last line if there isn't one\n"
 msgstr " -e, --add-eol         lägg till en radbrytning på sista raden om ingen finns\n"
 
-#: common.c:713
+#: common.c:718
 msgid " --error-binary        return an error when a binary file is skipped\n"
 msgstr ""
 
-#: common.c:714
+#: common.c:719
 msgid " -f, --force           force conversion of binary files\n"
 msgstr " -f, --force           tvinga konvertering av binära filer\n"
 
-#: common.c:717
+#: common.c:722
 msgid " -gb, --gb18030        convert UTF-16 to GB18030\n"
 msgstr " -gb, --gb18030        konvertera UTF-16 till GB18030\n"
 
-#: common.c:720
+#: common.c:725
 msgid " -h, --help            display this help text\n"
 msgstr " -h, --help            visar denna hjälptext\n"
 
-#: common.c:721
+#: common.c:726
 msgid ""
 " -i, --info[=FLAGS]    display file information\n"
 "   file ...            files to analyze\n"
@@ -225,23 +225,23 @@ msgstr ""
 " -i, --info[=FLAGGOR]  visa filinformation\n"
 "   fil …               filer att analysera\n"
 
-#: common.c:723
+#: common.c:728
 msgid " -k, --keepdate        keep output file date\n"
 msgstr " -k, --keepdate        behåll datum för utmatningsfilen\n"
 
-#: common.c:724
+#: common.c:729
 msgid " -L, --license         display software license\n"
 msgstr " -L, --license         visa programvarulicensen\n"
 
-#: common.c:725
+#: common.c:730
 msgid " -l, --newline         add additional newline\n"
 msgstr " -l, --newline         lägg till ytterligare nyrad\n"
 
-#: common.c:726
+#: common.c:731
 msgid " -m, --add-bom         add Byte Order Mark (default UTF-8)\n"
 msgstr " -m, --add-bom         lägg till byteordningsmarkering (Byte Order Mark) (standard för UTF-8)\n"
 
-#: common.c:727
+#: common.c:732
 msgid ""
 " -n, --newfile         write to new file\n"
 "   infile              original file in new-file mode\n"
@@ -251,23 +251,23 @@ msgstr ""
 "   infil               originalfil i nyfilsläge\n"
 "   utfil               utmatningsfil i nyfilsläge\n"
 
-#: common.c:731
+#: common.c:736
 msgid " --no-allow-chown      don't allow file ownership change (default)\n"
 msgstr " --no-allow-chown      tillåt inte ändring av ägarskap för fil (standard)\n"
 
-#: common.c:733
+#: common.c:738
 msgid " --no-add-eol          don't add a line break to the last line if there isn't one (default)\n"
 msgstr " --no-add-eol          lägg inte till en radbrytning på sista raden om det inte finns någon (standard)\n"
 
-#: common.c:734
+#: common.c:739
 msgid " --no-error-binary     don't return an error when a binary file is skipped (default)\n"
 msgstr ""
 
-#: common.c:735
+#: common.c:740
 msgid " -O, --to-stdout       write to standard output\n"
 msgstr " -O, --to-stdout       skriv till standard ut\n"
 
-#: common.c:736
+#: common.c:741
 msgid ""
 " -o, --oldfile         write to old file (default)\n"
 "   file ...            files to convert in old-file mode\n"
@@ -275,43 +275,43 @@ msgstr ""
 " -o, --oldfile         skriv till den gamla filen (standard)\n"
 "   fil …               filer att konvertera i äldrefilsläge\n"
 
-#: common.c:738
+#: common.c:743
 msgid " -q, --quiet           quiet mode, suppress all warnings\n"
 msgstr " -q, --quiet           tyst läge, dölj alla varningar\n"
 
-#: common.c:740
+#: common.c:745
 msgid " -r, --remove-bom      remove Byte Order Mark (default)\n"
 msgstr " -r, --remove-bom      ta bort byteordningsmarkering (Byte Order Mark) (standard)\n"
 
-#: common.c:742
+#: common.c:747
 msgid " -r, --remove-bom      remove Byte Order Mark\n"
 msgstr " -r, --remove-bom      ta bort byteordningsmarkering (Byte Order Mark)\n"
 
-#: common.c:743
+#: common.c:748
 msgid " -s, --safe            skip binary files (default)\n"
 msgstr " -s, --safe            hoppa över binära filer (standard)\n"
 
-#: common.c:745
+#: common.c:750
 msgid " -u,  --keep-utf16     keep UTF-16 encoding\n"
 msgstr " -u,  --keep-utf16     behåll UTF-16 teckenkodning\n"
 
-#: common.c:746
+#: common.c:751
 msgid " -ul, --assume-utf16le assume that the input format is UTF-16LE\n"
 msgstr " -ul, --assume-utf16le förmoda att inmatningsformatet är UTF-16LE\n"
 
-#: common.c:747
+#: common.c:752
 msgid " -ub, --assume-utf16be assume that the input format is UTF-16BE\n"
 msgstr " -ub, --assume-utf16be förmoda att inmatningsformatet är UTF-16BE\n"
 
-#: common.c:749
+#: common.c:754
 msgid " -v,  --verbose        verbose operation\n"
 msgstr " -v,  --verbose        utförlig drift\n"
 
-#: common.c:751
+#: common.c:756
 msgid " -F, --follow-symlink  follow symbolic links and convert the targets\n"
 msgstr " -F, --follow-symlink  följ symboliska länkar och konvertera målen\n"
 
-#: common.c:754
+#: common.c:759
 msgid ""
 " -R, --replace-symlink replace symbolic links with converted files\n"
 "                         (original target files remain unchanged)\n"
@@ -319,265 +319,265 @@ msgstr ""
 " -R, --replace-symlink ersätt symboliska länkar med konverterade filer\n"
 "                         (de ursprungliga målfilerna förblir oförändrade)\n"
 
-#: common.c:756
+#: common.c:761
 msgid " -S, --skip-symlink    keep symbolic links and targets unchanged (default)\n"
 msgstr " -S, --skip-symlink    behåll symboliska länkar och mål oförändrade (standard)\n"
 
-#: common.c:758
+#: common.c:763
 msgid " -V, --version         display version number\n"
 msgstr " -V, --version         visa versionsnummer\n"
 
-#: common.c:770
+#: common.c:775
 msgid "DOS 16 bit version (Watcom C).\n"
 msgstr "DOS 16-bitarsversion (Watcom C).\n"
 
-#: common.c:772
+#: common.c:777
 msgid "DOS 16 bit version (Turbo C).\n"
 msgstr "DOS 16-bitarsversion (Turbo C).\n"
 
-#: common.c:774
+#: common.c:779
 msgid "DOS 32 bit version (Watcom C).\n"
 msgstr "DOS 32-bitarsversion (Watcom C).\n"
 
-#: common.c:776
+#: common.c:781
 msgid "DOS 32 bit version (DJGPP).\n"
 msgstr "DOS 32-bitarsversion (DJGPP).\n"
 
-#: common.c:778
+#: common.c:783
 msgid "MSYS version.\n"
 msgstr "MSYS-version.\n"
 
-#: common.c:780
+#: common.c:785
 msgid "Cygwin version.\n"
 msgstr "Cygwin-version.\n"
 
-#: common.c:782
+#: common.c:787
 msgid "Windows 64 bit version (MinGW-w64).\n"
 msgstr "Windows 64-bitarsversion (MinGW-w64).\n"
 
-#: common.c:784
+#: common.c:789
 msgid "Windows 32 bit version (Watcom C).\n"
 msgstr "Windows 32-bitarsversion (Watcom C).\n"
 
-#: common.c:786
+#: common.c:791
 msgid "Windows 32 bit version (MinGW-w64).\n"
 msgstr "Windows 32-bitarsversion (MinGW-w64).\n"
 
-#: common.c:788
+#: common.c:793
 msgid "Windows 32 bit version (MinGW).\n"
 msgstr "Windows 32-bitarsversion (MinGW).\n"
 
-#: common.c:790
+#: common.c:795
 #, c-format
 msgid "Windows 64 bit version (MSVC %d).\n"
 msgstr "Windows 64-bitarsversion (MSVC %d).\n"
 
-#: common.c:792
+#: common.c:797
 #, c-format
 msgid "Windows 32 bit version (MSVC %d).\n"
 msgstr "Windows 32-bitarsversion (MSVC %d).\n"
 
-#: common.c:794
+#: common.c:799
 msgid "OS/2 version (Watcom C).\n"
 msgstr "OS/2-version (Watcom C).\n"
 
-#: common.c:796
+#: common.c:801
 msgid "OS/2 version (EMX).\n"
 msgstr "OS/2-version (EMX).\n"
 
-#: common.c:798
+#: common.c:803
 #, c-format
 msgid "%s version.\n"
 msgstr "%s version.\n"
 
-#: common.c:804
+#: common.c:809
 msgid "With Unicode UTF-16 support.\n"
 msgstr "Med stöd för Unicode UTF-16.\n"
 
-#: common.c:806
+#: common.c:811
 msgid "Without Unicode UTF-16 support.\n"
 msgstr "Utan stöd för Unicode UTF-16.\n"
 
-#: common.c:810
+#: common.c:815
 msgid "With Unicode file name support.\n"
 msgstr "Med stöd för Unicode-filnamn.\n"
 
-#: common.c:812
+#: common.c:817
 msgid "Without Unicode file name support.\n"
 msgstr "Utan stöd för Unicode-filnamn.\n"
 
-#: common.c:816
+#: common.c:821
 msgid "With native language support.\n"
 msgstr "Med modersmålsstöd.\n"
 
-#: common.c:821
+#: common.c:826
 msgid "With support to preserve the user and group ownership of files.\n"
 msgstr "Med stöd för att bevara användar- och gruppägarskap för filer.\n"
 
-#: common.c:823
+#: common.c:828
 msgid "Without support to preserve the user and group ownership of files.\n"
 msgstr "Utan stöd för att bevara användar- och gruppägarskap för filer.\n"
 
-#: common.c:1039
+#: common.c:1044
 msgid "Path for temporary output file is too long:"
 msgstr "Sökväg för temporär utmatningsfil är för lång:"
 
-#: common.c:1325 common.c:1332 common.c:1339 common.c:1346 common.c:1358
-#: common.c:1365
+#: common.c:1330 common.c:1337 common.c:1344 common.c:1351 common.c:1363
+#: common.c:1370
 #, c-format
 msgid "Writing %s BOM.\n"
 msgstr "Skriver %s BOM.\n"
 
-#: common.c:1325 common.c:1378 common.c:2085 common.c:2106
+#: common.c:1330 common.c:1383 common.c:2116 common.c:2137
 msgid "UTF-16LE"
 msgstr "UTF-16LE"
 
-#: common.c:1332 common.c:1381 common.c:2087 common.c:2108
+#: common.c:1337 common.c:1386 common.c:2118 common.c:2139
 msgid "UTF-16BE"
 msgstr "UTF-16BE"
 
-#: common.c:1339 common.c:1358 common.c:1387 common.c:2098
+#: common.c:1344 common.c:1363 common.c:1392 common.c:2129
 msgid "GB18030"
 msgstr "GB18030"
 
-#: common.c:1346 common.c:1365 common.c:1384 common.c:2100
+#: common.c:1351 common.c:1370 common.c:1389 common.c:2131
 msgid "UTF-8"
 msgstr "UTF-8"
 
-#: common.c:1410
+#: common.c:1415
 #, c-format
 msgid "Input file %s has %s BOM.\n"
 msgstr "Infil %s har %s BOM.\n"
 
-#: common.c:1451 common.c:1493
+#: common.c:1456 common.c:1498
 msgid "Assuming UTF-16LE encoding.\n"
 msgstr "Förmodar att UTF-16LE teckenkodning används.\n"
 
-#: common.c:1455 common.c:1497
+#: common.c:1460 common.c:1502
 msgid "Assuming UTF-16BE encoding.\n"
 msgstr "Förmodar att UTF-16BE teckenkodning används.\n"
 
-#: common.c:1660
+#: common.c:1667
 #, c-format
 msgid "problems resolving symbolic link '%s'\n"
 msgstr "fel uppstod vid upplösning av symbolisk länk ”%s”\n"
 
-#: common.c:1678
+#: common.c:1685
 #, c-format
 msgid "Failed to open temporary output file: %s\n"
 msgstr "Misslyckades att öppna temporär utmatningsfil: %s\n"
 
-#: common.c:1690
+#: common.c:1697
 #, c-format
 msgid "using %s as temporary file\n"
 msgstr "använder %s som temporär fil\n"
 
-#: common.c:1757 common.c:1785
+#: common.c:1778 common.c:1814
 #, c-format
 msgid "Failed to change the permissions of temporary output file %s:"
 msgstr "Misslyckades att ändra rättigheterna för temporär utmatningsfil %s:"
 
-#: common.c:1773
+#: common.c:1798
 #, c-format
 msgid "The user and/or group ownership of file %s is not preserved.\n"
 msgstr "Användar- och/eller gruppägarskap för fil %s bevaras inte.\n"
 
-#: common.c:1795
+#: common.c:1824
 #, c-format
 msgid "Failed to change the owner and group of temporary output file %s:"
 msgstr "Misslyckades att ändra ägare och grupp för temporär utmatningsfil %s:"
 
-#: common.c:1877
+#: common.c:1908
 #, c-format
 msgid "problems renaming '%s' to '%s':"
 msgstr "fel när '%s' bytte namn till '%s':"
 
-#: common.c:1881
+#: common.c:1912
 #, c-format
 msgid "          which is the target of symbolic link '%s'\n"
 msgstr "          vilken är målet för den symboliska länken ”%s”\n"
 
-#: common.c:1883
+#: common.c:1914
 #, c-format
 msgid "          output file remains in '%s'\n"
 msgstr "          utfil förblir i ”%s”\n"
 
-#: common.c:2060 common.c:2155
+#: common.c:2091 common.c:2186
 #, c-format
 msgid "Skipping binary file %s\n"
 msgstr "Hoppar över binärfil %s\n"
 
-#: common.c:2063 common.c:2158
+#: common.c:2094 common.c:2189
 #, c-format
 msgid "code page %d is not supported.\n"
 msgstr "saknar stöd för teckentabell %d.\n"
 
-#: common.c:2067 common.c:2162 common.c:2250
+#: common.c:2098 common.c:2193 common.c:2281
 #, c-format
 msgid "Skipping UTF-16 file %s, the size of wchar_t is %d bytes.\n"
 msgstr "Hoppar över UTF-16-fil %s, storleken på wchar_t är %d byte.\n"
 
-#: common.c:2070 common.c:2165
+#: common.c:2101 common.c:2196
 #, c-format
 msgid "Skipping UTF-16 file %s, an UTF-16 conversion error occurred on line %u.\n"
 msgstr "Hoppar över UTF-16-fil %s, ett UTF-16-konverteringsfel inträffade på rad %u.\n"
 
-#: common.c:2074 common.c:2169
+#: common.c:2105 common.c:2200
 #, c-format
 msgid "Skipping UTF-16 file %s, UTF-16 conversion is not supported in this version of %s.\n"
 msgstr "Hoppar över UTF-16-fil %s, UTF-16-konvertering saknar stöd i denna version av %s.\n"
 
-#: common.c:2140 common.c:2239
+#: common.c:2171 common.c:2270
 #, c-format
 msgid "Skipping %s, not a regular file.\n"
 msgstr "Hoppar över %s, är ingen vanlig fil.\n"
 
-#: common.c:2144
+#: common.c:2175
 #, c-format
 msgid "Skipping %s, output file %s is a symbolic link.\n"
 msgstr "Hoppar över %s, utfil %s är en symbolisk länk.\n"
 
-#: common.c:2146
+#: common.c:2177
 #, c-format
 msgid "Skipping symbolic link %s.\n"
 msgstr "Hoppar över symbolisk länk %s.\n"
 
-#: common.c:2149 common.c:2244
+#: common.c:2180 common.c:2275
 #, c-format
 msgid "Skipping symbolic link %s, target is not a regular file.\n"
 msgstr "Hoppar över symbolisk länk %s, målet är inte en vanlig fil.\n"
 
-#: common.c:2152
+#: common.c:2183
 #, c-format
 msgid "Skipping %s, target of symbolic link %s is not a regular file.\n"
 msgstr "Hoppar över %s, målet för den symboliska länken %s är inte en vanlig fil.\n"
 
-#: common.c:2177
+#: common.c:2208
 #, c-format
 msgid "converting file %s to file %s in Unix format...\n"
 msgstr "konverterar fil %s till fil %s i Unix-format…\n"
 
-#: common.c:2179
+#: common.c:2210
 #, c-format
 msgid "converting file %s to Unix format...\n"
 msgstr "konverterar fil %s till Unix-format…\n"
 
-#: common.c:2183
+#: common.c:2214
 #, c-format
 msgid "converting file %s to file %s in Mac format...\n"
 msgstr "konverterar fil %s till fil %s i Mac-format…\n"
 
-#: common.c:2185
+#: common.c:2216
 #, c-format
 msgid "converting file %s to Mac format...\n"
 msgstr "konverterar fil %s till Mac-format…\n"
 
-#: common.c:2188
+#: common.c:2219
 #, c-format
 msgid "converting file %s to file %s in DOS format...\n"
 msgstr "konverterar fil %s till fil %s i DOS-format…\n"
 
-#: common.c:2190
+#: common.c:2221
 #, c-format
 msgid "converting file %s to DOS format...\n"
 msgstr "konverterar fil %s till DOS-format…\n"
@@ -588,7 +588,7 @@ msgstr "konverterar fil %s till DOS-format…\n"
 #. 3rd %s is encoding of output file.
 #. 4th %s is name of output file.
 #. E.g.: converting UTF-16LE file in.txt to UTF-8 file out.txt in Unix format...
-#: common.c:2202
+#: common.c:2233
 #, c-format
 msgid "converting %s file %s to %s file %s in Unix format...\n"
 msgstr "konverterar %s-fil %s till %s-fil %s i Unix-format…\n"
@@ -598,105 +598,105 @@ msgstr "konverterar %s-fil %s till %s-fil %s i Unix-format…\n"
 #. 2nd %s is name of input file.
 #. 3rd %s is encoding of output (input file is overwritten).
 #. E.g.: converting UTF-16LE file foo.txt to UTF-8 Unix format...
-#: common.c:2209
+#: common.c:2240
 #, c-format
 msgid "converting %s file %s to %s Unix format...\n"
 msgstr "konverterar %s-fil %s till %s Unix-format…\n"
 
-#: common.c:2213
+#: common.c:2244
 #, c-format
 msgid "converting %s file %s to %s file %s in Mac format...\n"
 msgstr "konverterar %s-fil %s till %s-fil %s i Mac-format…\n"
 
-#: common.c:2215
+#: common.c:2246
 #, c-format
 msgid "converting %s file %s to %s Mac format...\n"
 msgstr "konverterar %s-fil %s till %s Mac-format…\n"
 
-#: common.c:2218
+#: common.c:2249
 #, c-format
 msgid "converting %s file %s to %s file %s in DOS format...\n"
 msgstr "konverterar %s-fil %s till %s-fil %s i DOS-format…\n"
 
-#: common.c:2220
+#: common.c:2251
 #, c-format
 msgid "converting %s file %s to %s DOS format...\n"
 msgstr "konverterar %s-fil %s till %s DOS-format…\n"
 
-#: common.c:2227
+#: common.c:2258
 #, c-format
 msgid "problems converting file %s to file %s\n"
 msgstr "fel vid konvertering från fil %s till fil %s\n"
 
-#: common.c:2229
+#: common.c:2260
 #, c-format
 msgid "problems converting file %s\n"
 msgstr "fel vid konvertering av fil %s\n"
 
-#: common.c:2392 common.c:2449
+#: common.c:2423 common.c:2480
 #, fuzzy, c-format
 msgid "cannot read from input file %s:"
 msgstr "kan inte läsa från inmatningsfil %s:"
 
-#: common.c:2633
+#: common.c:2664
 #, c-format
 msgid "wrong flag '%c' for option -i or --info\n"
 msgstr "felaktig flagga '%c' för argumentet -i eller --info\n"
 
-#: common.c:2774 common.c:2817
+#: common.c:2805 common.c:2848
 #, c-format
 msgid "active code page: %d\n"
 msgstr "aktiv teckentabell: %d\n"
 
-#: common.c:2829
+#: common.c:2860
 #, c-format
 msgid "invalid %s conversion mode specified\n"
 msgstr "ogiltigt konverteringsläge %s angivet\n"
 
-#: common.c:2837 common.c:2867
+#: common.c:2868 common.c:2898
 #, c-format
 msgid "option '%s' requires an argument\n"
 msgstr "flaggan ”%s” kräver ett argument\n"
 
-#: common.c:2859
+#: common.c:2890
 #, c-format
 msgid "invalid %s display encoding specified\n"
 msgstr "ogiltig %s-kodning angiven\n"
 
-#: common.c:2879 common.c:2893 common.c:2905
+#: common.c:2910 common.c:2924 common.c:2936
 #, c-format
 msgid "target of file %s not specified in new-file mode\n"
 msgstr "målet för fil %s specificerades inte i nyfilsläge\n"
 
-#: common.c:2988
+#: common.c:3019
 #, fuzzy, c-format
 msgid "cannot read from input file: %s\n"
 msgstr "kan inte läsa från inmatningsfil: %s\n"
 
-#: common.c:2998 common.c:3010
+#: common.c:3029 common.c:3041
 #, fuzzy, c-format
 msgid "cannot write to output file: %s\n"
 msgstr "kan inte skriva till utfil: %s\n"
 
-#: common.c:3041 common.c:3082
+#: common.c:3072 common.c:3113
 msgid "error: Invalid surrogate pair. Missing low surrogate.\n"
 msgstr "fel: Ogiltigt surrogatpar. Den lägre delen av surrogatparet saknas.\n"
 
-#: common.c:3100
+#: common.c:3131
 msgid "error: Invalid surrogate pair. Missing high surrogate.\n"
 msgstr "fel: Ogiltigt surrogatpar. Den högre delen av surrogatparet saknas.\n"
 
-#: common.c:3203
+#: common.c:3234
 #, c-format
 msgid "Converted %u out of %u line breaks.\n"
 msgstr "Konverterade %u av %u radbrytningar.\n"
 
-#: common.c:3217
+#: common.c:3248
 #, c-format
 msgid "Binary symbol 0x00%02X found at line %u\n"
 msgstr "Binärsymbol 0x00%02X hittades på rad %u\n"
 
-#: common.c:3241
+#: common.c:3272
 #, c-format
 msgid "Binary symbol 0x%02X found at line %u\n"
 msgstr "Binärsymbol 0x%02X hittades på rad %u\n"
