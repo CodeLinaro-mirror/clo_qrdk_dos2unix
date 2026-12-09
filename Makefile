@@ -51,19 +51,11 @@ distlocal:
 	$(MAKE) dist GITREPO=${PWD}
 
 
-# Create pgp signature. Required for Debian Linux.
-# See http://narfation.org/2013/06/23/signed-upstream-tarballs-in-debian
+# Create pgp signature.
 # Target: pgpsign - Create pgp signature.
 pgpsign:
-	cd ..; gpg --detach-sign --armor ${RELEASE_DIR_DOS2UNIX}.tar.gz
+	cd ..; gpg --default-key B05C1F8EAF969131EEF7193EC0ECE1212D2B0526 --detach-sign --armor ${RELEASE_DIR_DOS2UNIX}.tar.gz
 
-# Send the key tp HKP/SKS keyserver.
-# You might want to add this to receive kes easily:
-#
-#    # .gnupg/gpg.conf
-#    keyserver  hkp://pool.sks-keyservers.net
-pgpsend:
-	cd ..; gpg --keyserver pool.sks-keyservers.net --send-keys B12725BE
 
 # Target: tag - Create a tag
 tag:

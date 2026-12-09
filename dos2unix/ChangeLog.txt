@@ -1,3 +1,7 @@
+2026-12-09 Erwin Waterlander <waterlan@xs4all.nl>
+	* Version 7.5.8
+	* PGP signatures with new key. See https://waterlander.net/pgp.html
+
 2026-11-23 Basil Addington <Basil.Addington@BazTekRestoration.com>
 	* Improved query_con_codepage().
 	* Cleanup common.h.

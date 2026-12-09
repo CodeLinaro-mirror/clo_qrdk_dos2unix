@@ -1,4 +1,4 @@
-2026-??-??: Version 7.5.8
+2026-12-09: Version 7.5.8
 
  * Fixed possible metadata updates on an user chosen path.
  * Fix: Validated input pathname could be swapped before opening.

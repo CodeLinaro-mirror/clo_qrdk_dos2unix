@@ -241,7 +241,7 @@ DOCUMENTATION
 
 WINDOWS 32 BIT PORT
 
-    Using Mingw <https://osdn.net/projects/mingw/>,
+    Using Mingw <https://sourceforge.net/projects/mingw/>,
     or MinGW-w64 <https://www.mingw-w64.org/>.
 
     I  advise to use MinGW-w64, because MinGW-w64 has support for
